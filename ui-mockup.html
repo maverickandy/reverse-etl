@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reverse ETL Platform - Modern UI Mockup for CEO</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background: linear-gradient(135deg, #d4f1e8 0%, #c8e6db 50%, #b8dbc8 100%);
+            min-height: 100vh;
+        }
+        .mockup-container {
+            max-width: 1600px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        .page-mockup {
+            margin-bottom: 60px;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+            background: white;
+        }
+        .browser-bar {
+            background: #f3f4f6;
+            padding: 12px 20px;
+            border-bottom: 1px solid #d1d5db;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .browser-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+        }
+        .url-bar {
+            flex: 1;
+            background: white;
+            padding: 6px 16px;
+            border-radius: 8px;
+            font-size: 13px;
+            color: #6b7280;
+            font-family: monospace;
+        }
+        .sidebar {
+            width: 256px;
+            background: white;
+            border-right: 1px solid #e5e7eb;
+            padding: 24px;
+            min-height: 600px;
+        }
+        .sidebar-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 10px 12px;
+            border-radius: 8px;
+            margin-bottom: 4px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .sidebar-item:hover {
+            background: #f3f4f6;
+        }
+        .sidebar-item.active {
+            background: #d1fae5;
+            color: #065f46;
+            font-weight: 500;
+        }
+        .main-content {
+            flex: 1;
+            background: linear-gradient(135deg, #d4f1e8 0%, #c8e6db 50%, #b8dbc8 100%);
+            padding: 32px;
+        }
+        .card-blur {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            border-radius: 16px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+        .ceo-note {
+            background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+            border-left: 4px solid #f59e0b;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+        .feature-highlight {
+            border: 3px solid #10b981;
+            box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.1);
+        }
+    </style>
+</head>
+<body>
+    <div class="mockup-container">
+        <!-- Header -->
+        <div class="text-center mb-12">
+            <div class="inline-block bg-white/90 backdrop-blur px-8 py-6 rounded-2xl shadow-lg">
+                <h1 class="text-5xl font-bold text-gray-900 mb-3">rETL Platform</h1>
+                <p class="text-xl text-gray-600 mb-2">Modern UI Design Preview for CEO</p>
+                <p class="text-sm text-teal-600 font-semibold">✨ New Design - March 2026</p>
+            </div>
+        </div>
+
+        <!-- Dashboard Page -->
+        <div class="page-mockup feature-highlight">
+            <div class="browser-bar">
+                <div class="browser-dot bg-red-500"></div>
+                <div class="browser-dot bg-yellow-500"></div>
+                <div class="browser-dot bg-green-500"></div>
+                <div class="url-bar">http://localhost:8000/dashboard</div>
+            </div>
+
+            <div style="display: flex; min-height: 700px;">
+                <!-- Sidebar -->
+                <div class="sidebar">
+                    <h1 class="text-2xl font-bold text-gray-900 mb-6">rETL</h1>
+
+                    <!-- Workspace Selector -->
+                    <div class="mb-6 p-3 bg-gray-50 rounded-lg">
+                        <div class="flex items-center gap-2">
+                            <div class="w-8 h-8 bg-gray-200 rounded flex items-center justify-center text-xs">🏢</div>
+                            <div class="flex-1">
+                                <div class="text-sm font-medium">My Workspace</div>
+                                <div class="text-xs text-gray-500">Free plan</div>
+                            </div>
+                            <svg class="w-4 h-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <!-- Navigation -->
+                    <div class="mb-6">
+                        <div class="sidebar-item active">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path>
+                            </svg>
+                            <span>Overview</span>
+                        </div>
+                        <div class="sidebar-item">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7"></path>
+                            </svg>
+                            <span>Sources</span>
+                        </div>
+                        <div class="sidebar-item">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6"></path>
+                            </svg>
+                            <span>Destinations</span>
+                        </div>
+                        <div class="sidebar-item">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2"></path>
+                            </svg>
+                            <span>Data Models</span>
+                        </div>
+                        <div class="sidebar-item opacity-50">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9"></path>
+                            </svg>
+                            <span>Syncs</span>
+                            <span class="text-xs bg-gray-200 px-2 py-0.5 rounded ml-auto">Soon</span>
+                        </div>
+                    </div>
+
+                    <!-- User Profile -->
+                    <div class="mt-auto pt-6 border-t border-gray-200">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 bg-gradient-to-br from-green-400 to-teal-500 rounded-full flex items-center justify-center text-white font-semibold">
+                                JD
+                            </div>
+                            <div class="flex-1 min-w-0">
+                                <div class="text-sm font-medium truncate">John Doe</div>
+                                <div class="text-xs text-gray-500 truncate">john@company.com</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Content -->
+                <div class="main-content">
+                    <!-- Top Header -->
+                    <div class="flex items-center justify-between mb-8">
+                        <!-- Search Bar -->
+                        <div class="flex-1 max-w-2xl">
+                            <div class="relative">
+                                <input type="text" placeholder="Search" class="w-full px-4 py-2 pl-10 pr-12 rounded-lg border border-gray-200 bg-white/80 backdrop-blur">
+                                <svg class="absolute left-3 top-2.5 w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                                </svg>
+                                <kbd class="absolute right-3 top-2 px-2 py-1 text-xs text-gray-500 bg-gray-100 rounded">⌘ K</kbd>
+                            </div>
+                        </div>
+
+                        <!-- User Menu -->
+                        <div class="flex items-center gap-4 ml-6">
+                            <button class="p-2 hover:bg-white/50 rounded-lg">🔔</button>
+                            <div class="flex items-center gap-2 px-3 py-2 bg-white/50 rounded-lg">
+                                <div class="w-8 h-8 bg-gradient-to-br from-green-400 to-teal-500 rounded-full"></div>
+                                <div class="text-sm">
+                                    <div class="font-medium">John Doe</div>
+                                    <div class="text-xs text-gray-500">ID: 4827682</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Dashboard Title -->
+                    <div class="flex items-center justify-between mb-6">
+                        <div>
+                            <h1 class="text-3xl font-bold text-gray-900">Dashboard</h1>
+                            <p class="text-gray-600 mt-1">Welcome, Let's dive into your data syncing journey.</p>
+                        </div>
+                        <button class="px-6 py-3 bg-teal-600 text-white font-medium rounded-lg shadow-sm hover:bg-teal-700 transition">
+                            + Create Source
+                        </button>
+                    </div>
+
+                    <!-- Stats Card -->
+                    <div class="card-blur p-6 mb-6">
+                        <div class="flex items-center justify-between mb-6">
+                            <div>
+                                <h2 class="text-xl font-semibold">Performance Overview</h2>
+                                <p class="text-sm text-gray-500">15 Mar, 2026</p>
+                            </div>
+                            <div class="flex gap-2">
+                                <button class="px-3 py-1 text-sm text-gray-600 hover:bg-gray-100 rounded-lg">📊 Sort</button>
+                                <button class="px-3 py-1 text-sm text-gray-600 hover:bg-gray-100 rounded-lg">🔍 Filter</button>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-4 gap-6">
+                            <div class="border-r border-gray-100">
+                                <div class="text-sm text-gray-500 mb-2">Sources</div>
+                                <div class="flex items-baseline gap-2">
+                                    <div class="text-3xl font-bold">3</div>
+                                    <span class="px-2 py-0.5 text-xs bg-green-100 text-green-800 rounded font-medium">↗ Active</span>
+                                </div>
+                            </div>
+                            <div class="border-r border-gray-100">
+                                <div class="text-sm text-gray-500 mb-2">Destinations</div>
+                                <div class="flex items-baseline gap-2">
+                                    <div class="text-3xl font-bold">5</div>
+                                    <span class="px-2 py-0.5 text-xs bg-green-100 text-green-800 rounded font-medium">↗ Ready</span>
+                                </div>
+                            </div>
+                            <div class="border-r border-gray-100">
+                                <div class="text-sm text-gray-500 mb-2">Data Models</div>
+                                <div class="flex items-baseline gap-2">
+                                    <div class="text-3xl font-bold">8</div>
+                                    <span class="px-2 py-0.5 text-xs bg-green-100 text-green-800 rounded font-medium">↗ Configured</span>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="text-sm text-gray-500 mb-2">Syncs</div>
+                                <div class="flex items-baseline gap-2">
+                                    <div class="text-3xl font-bold">0</div>
+                                    <span class="px-2 py-0.5 text-xs bg-gray-100 text-gray-600 rounded">Soon</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quick Actions Grid -->
+                    <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 24px;">
+                        <!-- Left Column -->
+                        <div>
+                            <div class="card-blur p-6">
+                                <h2 class="text-xl font-semibold mb-4">Quick Actions</h2>
+                                <div class="grid grid-cols-2 gap-4">
+                                    <div class="border-2 border-dashed border-gray-300 rounded-xl p-4 hover:border-teal-500 hover:bg-teal-50/50 transition cursor-pointer">
+                                        <div class="flex gap-3">
+                                            <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center text-2xl">💾</div>
+                                            <div>
+                                                <h3 class="font-semibold">Add Source</h3>
+                                                <p class="text-sm text-gray-600">Connect your data warehouse</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="border-2 border-dashed border-gray-300 rounded-xl p-4 hover:border-purple-500 hover:bg-purple-50/50 transition cursor-pointer">
+                                        <div class="flex gap-3">
+                                            <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center text-2xl">🎯</div>
+                                            <div>
+                                                <h3 class="font-semibold">Add Destination</h3>
+                                                <p class="text-sm text-gray-600">Connect to business tools</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Right Column -->
+                        <div>
+                            <div class="card-blur p-6">
+                                <h2 class="text-xl font-semibold mb-4">Resources</h2>
+                                <div class="space-y-3">
+                                    <div class="p-3 rounded-lg hover:bg-gray-50 cursor-pointer flex items-center justify-between">
+                                        <div class="flex items-center gap-3">
+                                            <div class="w-10 h-10 bg-blue-100 rounded-lg flex items-center justify-center">💾</div>
+                                            <div>
+                                                <div class="font-medium">Sources</div>
+                                                <div class="text-sm text-gray-500">3 configured</div>
+                                            </div>
+                                        </div>
+                                        <span>→</span>
+                                    </div>
+                                    <div class="p-3 rounded-lg hover:bg-gray-50 cursor-pointer flex items-center justify-between">
+                                        <div class="flex items-center gap-3">
+                                            <div class="w-10 h-10 bg-purple-100 rounded-lg flex items-center justify-center">🎯</div>
+                                            <div>
+                                                <div class="font-medium">Destinations</div>
+                                                <div class="text-sm text-gray-500">5 connected</div>
+                                            </div>
+                                        </div>
+                                        <span>→</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="ceo-note">
+                <p class="font-bold text-amber-900 text-lg mb-2">💡 CEO Talking Point: Modern, Professional Design</p>
+                <p class="text-amber-800"><strong>Key Message:</strong> "We've invested in a world-class UI/UX that rivals enterprise SaaS products. The soft green gradient creates a calm, professional environment while the sidebar navigation provides intuitive access to all features."</p>
+                <ul class="mt-3 ml-5 text-sm text-amber-800 space-y-1">
+                    <li>✨ Glass morphism effects (backdrop blur) create depth</li>
+                    <li>🎨 Consistent color scheme with green/teal brand identity</li>
+                    <li>📱 Modern sidebar navigation (industry standard)</li>
+                    <li>⚡ Fast, responsive interface with smooth transitions</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- SQL Editor Feature -->
+        <div class="page-mockup feature-highlight" style="border-color: #f59e0b;">
+            <div class="browser-bar">
+                <div class="browser-dot bg-red-500"></div>
+                <div class="browser-dot bg-yellow-500"></div>
+                <div class="browser-dot bg-green-500"></div>
+                <div class="url-bar">http://localhost:8000/models/create</div>
+            </div>
+
+            <div style="display: flex;">
+                <!-- Sidebar (simplified) -->
+                <div class="sidebar">
+                    <h1 class="text-2xl font-bold text-gray-900 mb-6">rETL</h1>
+                    <div class="sidebar-item">
+                        <span>🏠</span>
+                        <span>Overview</span>
+                    </div>
+                    <div class="sidebar-item">
+                        <span>💾</span>
+                        <span>Sources</span>
+                    </div>
+                    <div class="sidebar-item">
+                        <span>🎯</span>
+                        <span>Destinations</span>
+                    </div>
+                    <div class="sidebar-item active">
+                        <span>📋</span>
+                        <span>Data Models</span>
+                    </div>
+                </div>
+
+                <!-- Main Content -->
+                <div class="main-content">
+                    <h1 class="text-3xl font-bold text-gray-900 mb-2">Create Data Model</h1>
+                    <p class="text-gray-600 mb-6">Define your data with SQL and preview results instantly</p>
+
+                    <div class="card-blur p-6">
+                        <!-- Form Fields -->
+                        <div class="mb-4">
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Name *</label>
+                            <input type="text" value="Active Customers" class="w-full px-3 py-2 border border-gray-300 rounded-lg">
+                        </div>
+
+                        <div class="mb-4">
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Source *</label>
+                            <select class="w-full px-3 py-2 border border-gray-300 rounded-lg">
+                                <option>Production PostgreSQL</option>
+                            </select>
+                        </div>
+
+                        <!-- SQL Editor -->
+                        <div class="mb-4">
+                            <label class="block text-sm font-medium text-gray-700 mb-2">SQL Query * ⭐</label>
+                            <div class="border border-gray-300 rounded-lg overflow-hidden" style="background: #263238; color: #89DDFF; font-family: monospace; font-size: 13px; line-height: 1.6;">
+                                <div class="p-4">
+                                    <span style="color: #C792EA;">SELECT</span><br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;c.id,<br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;c.email,<br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;c.name,<br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #82AAFF;">COUNT</span>(o.id) <span style="color: #C792EA;">AS</span> total_orders,<br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #82AAFF;">SUM</span>(o.amount) <span style="color: #C792EA;">AS</span> total_revenue<br>
+                                    <span style="color: #C792EA;">FROM</span> customers c<br>
+                                    <span style="color: #C792EA;">LEFT JOIN</span> orders o <span style="color: #C792EA;">ON</span> c.id = o.customer_id<br>
+                                    <span style="color: #C792EA;">WHERE</span> c.active = <span style="color: #C3E88D;">true</span><br>
+                                    <span style="color: #C792EA;">GROUP BY</span> c.id<br>
+                                    <span style="color: #C792EA;">ORDER BY</span> total_revenue <span style="color: #C792EA;">DESC</span>
+                                </div>
+                            </div>
+                            <p class="text-xs text-gray-500 mt-2">✨ Professional syntax highlighting with CodeMirror</p>
+                        </div>
+
+                        <!-- Preview Button -->
+                        <button class="px-6 py-2 bg-gray-700 text-white rounded-lg hover:bg-gray-800 font-medium mb-6">
+                            🔍 Preview Results
+                        </button>
+
+                        <!-- Preview Results -->
+                        <div class="border-2 border-green-300 rounded-xl p-6 bg-green-50">
+                            <h3 class="text-lg font-semibold mb-3 text-green-900">✅ Preview Results</h3>
+                            <p class="text-sm text-gray-600 mb-4">Showing 10 rows • Query executed in 45ms</p>
+
+                            <!-- Detected Columns -->
+                            <div class="mb-4">
+                                <p class="text-sm font-medium text-gray-700 mb-2">Detected Columns:</p>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="px-3 py-1 bg-blue-100 text-blue-800 text-xs font-medium rounded-full">id</span>
+                                    <span class="px-3 py-1 bg-blue-100 text-blue-800 text-xs font-medium rounded-full">email</span>
+                                    <span class="px-3 py-1 bg-blue-100 text-blue-800 text-xs font-medium rounded-full">name</span>
+                                    <span class="px-3 py-1 bg-blue-100 text-blue-800 text-xs font-medium rounded-full">total_orders</span>
+                                    <span class="px-3 py-1 bg-blue-100 text-blue-800 text-xs font-medium rounded-full">total_revenue</span>
+                                </div>
+                            </div>
+
+                            <!-- Data Table -->
+                            <div class="bg-white rounded-lg overflow-hidden border">
+                                <table class="min-w-full text-sm">
+                                    <thead class="bg-gray-50">
+                                        <tr>
+                                            <th class="px-4 py-2 text-left text-xs font-medium text-gray-500 uppercase">ID</th>
+                                            <th class="px-4 py-2 text-left text-xs font-medium text-gray-500 uppercase">Email</th>
+                                            <th class="px-4 py-2 text-left text-xs font-medium text-gray-500 uppercase">Name</th>
+                                            <th class="px-4 py-2 text-left text-xs font-medium text-gray-500 uppercase">Orders</th>
+                                            <th class="px-4 py-2 text-left text-xs font-medium text-gray-500 uppercase">Revenue</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody class="divide-y">
+                                        <tr>
+                                            <td class="px-4 py-2">1001</td>
+                                            <td class="px-4 py-2">john@acme.com</td>
+                                            <td class="px-4 py-2">John Smith</td>
+                                            <td class="px-4 py-2">15</td>
+                                            <td class="px-4 py-2 font-semibold text-green-600">$45,890</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="px-4 py-2">1002</td>
+                                            <td class="px-4 py-2">sarah@widgets.io</td>
+                                            <td class="px-4 py-2">Sarah Johnson</td>
+                                            <td class="px-4 py-2">8</td>
+                                            <td class="px-4 py-2 font-semibold text-green-600">$32,100</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="ceo-note" style="background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%); border-left-color: #f59e0b;">
+                <p class="font-bold text-amber-900 text-xl mb-2">⭐ CEO TALKING POINT: The Killer Feature</p>
+                <p class="text-amber-900 mb-3"><strong>"This is what separates us from every competitor in the market."</strong></p>
+                <p class="text-amber-800 mb-2">Our enterprise-grade SQL editor with instant preview gives data teams superpowers:</p>
+                <ul class="ml-5 text-amber-800 space-y-2">
+                    <li><strong>✅ Test queries before deploying</strong> - No more "deploy and pray"</li>
+                    <li><strong>✅ Auto-detect columns</strong> - Smart column detection saves hours of configuration</li>
+                    <li><strong>✅ Professional syntax highlighting</strong> - CodeMirror integration (same as VS Code)</li>
+                    <li><strong>✅ Instant validation</strong> - See results in milliseconds, catch errors immediately</li>
+                </ul>
+                <p class="text-amber-900 font-semibold mt-3">💰 Business Impact: This feature alone justifies premium pricing. Competitors charge extra for SQL validation - we include it by default.</p>
+            </div>
+        </div>
+
+        <!-- Key Takeaways -->
+        <div class="card-blur p-10" style="background: linear-gradient(135deg, #14b8a6 0%, #059669 100%); color: white;">
+            <h2 class="text-4xl font-bold mb-6">Key Takeaways for CEO Presentation</h2>
+
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">🎨 Design Excellence</h3>
+                    <ul class="space-y-2 text-teal-50">
+                        <li>✨ Modern sidebar navigation</li>
+                        <li>✨ Soft gradient backgrounds</li>
+                        <li>✨ Glass morphism effects</li>
+                        <li>✨ Smooth transitions</li>
+                        <li>✨ Professional color palette</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">⚡ Technical Features</h3>
+                    <ul class="space-y-2 text-teal-50">
+                        <li>🚀 Enterprise SQL editor</li>
+                        <li>🚀 Instant query preview</li>
+                        <li>🚀 Real-time validation</li>
+                        <li>🚀 Auto column detection</li>
+                        <li>🚀 Syntax highlighting</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">💼 Business Value</h3>
+                    <ul class="space-y-2 text-teal-50">
+                        <li>💰 Premium UI = Premium pricing</li>
+                        <li>💰 Self-service = Lower support costs</li>
+                        <li>💰 Fast setup = Happy customers</li>
+                        <li>💰 Enterprise features = Enterprise deals</li>
+                        <li>💰 Secure & scalable architecture</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="bg-white/20 rounded-xl p-6 backdrop-blur">
+                <p class="text-xl font-semibold mb-2">🎯 Competitive Advantage</p>
+                <p class="text-teal-50 text-lg">
+                    "While competitors offer basic reverse ETL, we deliver an enterprise-grade platform with professional tooling.
+                    Our SQL editor with instant preview is a game-changer that justifies premium pricing and attracts data-savvy teams."
+                </p>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="text-center mt-12 bg-white/90 backdrop-blur p-8 rounded-2xl">
+            <h3 class="text-2xl font-bold text-gray-900 mb-4">Ready to See It Live?</h3>
+            <p class="text-gray-600 mb-4">To capture actual screenshots for the presentation:</p>
+            <div class="inline-block bg-gray-100 px-6 py-3 rounded-lg">
+                <code class="text-sm font-mono">php artisan serve</code>
+            </div>
+            <p class="text-sm text-gray-500 mt-4">Then visit <strong>http://localhost:8000/dashboard</strong></p>
+            <p class="text-xs text-gray-400 mt-2">Full instructions in SCREENSHOT_GUIDE.md</p>
+        </div>
+    </div>
+</body>
+</html>
