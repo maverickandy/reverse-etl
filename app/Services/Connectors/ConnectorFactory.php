@@ -6,6 +6,7 @@ use App\Services\Connectors\Contracts\DestinationConnector;
 use App\Services\Connectors\Contracts\SourceConnector;
 use App\Services\Connectors\Destinations\WebhookConnector;
 use App\Services\Connectors\Sources\PostgreSQLConnector;
+use App\Services\Connectors\Sources\ShopifyConnector;
 use App\Services\Connectors\Sources\WooCommerceConnector;
 use InvalidArgumentException;
 
@@ -16,6 +17,7 @@ class ConnectorFactory
      */
     protected array $sourceConnectors = [
         'postgresql'  => PostgreSQLConnector::class,
+        'shopify'     => ShopifyConnector::class,
         'woocommerce' => WooCommerceConnector::class,
         // Future: 'snowflake' => SnowflakeConnector::class,
         // Future: 'bigquery' => BigQueryConnector::class,

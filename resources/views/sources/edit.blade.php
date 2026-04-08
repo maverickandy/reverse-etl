@@ -133,6 +133,27 @@
                             </div>
                         </div>
 
+                        <!-- Shopify Credentials -->
+                        <div x-show="selectedType === 'shopify'" x-cloak>
+                            <h3 class="text-lg font-medium text-gray-900 mb-4">Shopify Credentials</h3>
+                            <p class="text-sm text-yellow-600 mb-4">Re-enter credentials to update them.</p>
+
+                            <div class="mb-4">
+                                <label for="shopify_shop_domain" class="block text-sm font-medium text-gray-700">Shop Domain</label>
+                                <input type="text" name="credentials[shop_domain]" id="shopify_shop_domain"
+                                       value="{{ old('credentials.shop_domain', $source->credentials['shop_domain'] ?? '') }}"
+                                       placeholder="myshop.myshopify.com"
+                                       class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500">
+                            </div>
+
+                            <div class="mb-4">
+                                <label for="shopify_access_token" class="block text-sm font-medium text-gray-700">Access Token</label>
+                                <input type="password" name="credentials[access_token]" id="shopify_access_token"
+                                       placeholder="Enter new access token to change"
+                                       class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500">
+                            </div>
+                        </div>
+
                         <!-- Submit Buttons -->
                         <div class="flex items-center justify-end space-x-4 mt-6">
                             <a href="{{ route('sources.show', $source) }}" class="text-gray-600 hover:text-gray-900">Cancel</a>

@@ -110,6 +110,25 @@
                             </div>
                         </div>
 
+                        <!-- Shopify Credentials -->
+                        <div x-show="selectedType === 'shopify'" x-cloak>
+                            <h3 class="text-lg font-medium text-gray-900 mb-4">Shopify Credentials</h3>
+
+                            <div class="mb-4">
+                                <label for="shopify_shop_domain" class="block text-sm font-medium text-gray-700">Shop Domain</label>
+                                <input type="text" id="shopify_shop_domain" x-model="credentials.shop_domain"
+                                       placeholder="myshop.myshopify.com"
+                                       class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500">
+                            </div>
+
+                            <div class="mb-4">
+                                <label for="shopify_access_token" class="block text-sm font-medium text-gray-700">Access Token</label>
+                                <input type="password" id="shopify_access_token" x-model="credentials.access_token"
+                                       placeholder="shpat_…"
+                                       class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500">
+                            </div>
+                        </div>
+
                         <!-- Hidden inputs to submit credentials -->
                         <template x-for="(value, key) in credentials" :key="key">
                             <input type="hidden" :name="'credentials[' + key + ']'" :value="value">
@@ -159,6 +178,8 @@
                     store_url: '',
                     consumer_key: '',
                     consumer_secret: '',
+                    shop_domain: '',
+                    access_token: '',
                 },
                 testing: false,
                 testResult: null,
